@@ -1,0 +1,13 @@
+{
+  "name": "tema-devops-build",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "build": "echo 'Se pregateste aplicatia...' && node index.js",
+  "test": "echo 'Nu exista teste momentan, dar trecem mai departe' && exit 0"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
